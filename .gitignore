@@ -14,3 +14,6 @@ venv/
 .flutter-plugins-dependencies
 build/
 .idea/
+# Allow example environment files
+!backend/.env.example
+!**/.env.example
